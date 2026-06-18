@@ -6,10 +6,7 @@ const processSalesCoffee = async () => {
   if (result.success) {
     const tableBody = document.querySelector("#example tbody");
 
-    const parser = new DOMParser();
-    const xml = parser.parseFromString(result.body, "application/xml");
-
-    const rows = xml.querySelectorAll("row");
+    const rows = result.body.querySelectorAll("row");
 
     let contentHTML = "";
 

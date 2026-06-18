@@ -7,10 +7,13 @@ const getSalesCoffee = async () => {
     }
 
     const result = await response.text();
+    const parser = new DOMParser();
+
+    const xml = parser.parseFromString(result, "application/xml");
 
     return {
       success: true,
-      body: result,
+      body: xml,
     };
 
   } catch (error) {
