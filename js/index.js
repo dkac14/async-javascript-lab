@@ -1,3 +1,5 @@
+'use strict';
+
 import { getSalesCoffee } from "./requirements.js";
 
 const processSalesCoffee = async () => {
